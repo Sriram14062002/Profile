@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sriram P | QA Engineer & Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<!-- PAGE LOADER -->
+<div id="loader">
+  <div class="loader-text">Loading Portfolio...</div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div id="progress-bar"></div>
+
+<!-- HOVER SOUND -->
+<audio id="hoverSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <div class="logo">Sriram P</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Expertise</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="theme-toggle" id="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Hi, I'm <span>Sriram P</span></h1>
+        <h2><span class="typing"></span></h2>
+        <p>
+            Quality-focused <strong>QA Engineer</strong> and 
+            <strong>Python Full Stack Developer</strong> specializing in 
+            building reliable, scalable, and high-performance web applications.
+            Passionate about delivering bug-free, optimized, and user-friendly software solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="Sriram Paramasivam.pdf" download class="btn primary">
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+
+            <a href="#contact" class="btn secondary">
+                <i class="fas fa-paper-plane"></i> Hire Me
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/resized_image.png" alt="Sriram Profile Photo">
+    </div>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section reveal">
+    <h2>Professional Summary</h2>
+
+    <p>
+        I am a detail-oriented Quality Assurance Engineer and Python Full Stack Developer 
+        with experience in manual testing, database validation, web development, and 
+        regulatory data compliance. I have worked across EdTech, Pharma, and IT service domains.
+    </p>
+
+    <p>
+        With a strong foundation in Software Development Life Cycle (SDLC) and 
+        Software Testing Life Cycle (STLC), I combine development knowledge 
+        with quality assurance expertise to deliver robust software solutions.
+    </p>
+
+    <p>
+        My technical skill set includes front-end technologies (HTML, CSS, Bootstrap, JavaScript),
+        backend development using Python & Django, database management (MySQL, SQLite),
+        and structured test case design with defect tracking.
+    </p>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section reveal">
+    <h2>Technical Skills</h2>
+
+    <div class="skill">
+        <span>Manual Testing & QA</span>
+        <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Python & Django</span>
+        <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>HTML, CSS, Bootstrap</span>
+        <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>SQL & Database Validation</span>
+        <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>JavaScript</span>
+        <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+    </div>
+</section>
+
+<section id="services" class="section reveal">
+    <h2>Core Expertise</h2>
+
+    <div class="card">
+        <h3>Quality Assurance & Testing</h3>
+        <p>
+            Requirement analysis, test case creation, functional testing, regression testing,
+            bug reporting, database validation, API fundamentals, and Agile methodology.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Python Full Stack Development</h3>
+        <p>
+            Developing responsive web applications using HTML, CSS, Bootstrap,
+            backend logic with Python & Django, database integration,
+            and deployment fundamentals.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Database & Data Validation</h3>
+        <p>
+            Writing SQL queries, performing joins, filtering, sorting,
+            validating backend records, and ensuring data integrity.
+        </p>
+    </div>
+</section>
+
+<section id="projects" class="section reveal">
+    <h2>B-Drive – Cloud Record Sharing System</h2>
+
+    <div class="card">
+        <h3>Project Overview</h3>
+        <p>
+            B-Drive is a web-based cloud storage and online record sharing system 
+            designed to securely manage, store, and examine digital files.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Technology Stack</h3>
+        <ul>
+            <li><strong>Front-End:</strong> HTML, CSS, JavaScript, Bootstrap, PHP</li>
+            <li><strong>Back-End:</strong> MySQL Database</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Key Responsibilities</h3>
+        <ul>
+            <li>Designed responsive UI using HTML, CSS & Bootstrap</li>
+            <li>Implemented dynamic functionalities using PHP</li>
+            <li>Integrated MySQL database</li>
+        </ul>
+    </div>
+</section>
+
+<section id="certificates" class="section reveal">
+    <h2>Certifications</h2>
+
+    <div class="cert-grid">
+
+        <!-- Python Full Stack -->
+        <div class="cert-card">
+
+            <div class="cert-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+
+            <div class="cert-info">
+                <h3>Python Full Stack Development</h3>
+                <p>Issued by: Yuva Sakthi Academy</p>
+
+                <div class="cert-buttons">
+                    <a href="certificates/Python eCetrificate.PDF" 
+                       target="_blank" 
+                       class="cert-btn view-btn">
+                        View Certificate
+                    </a>
+
+                    <a href="certificates/Python eCetrificate.PDF" 
+                       download 
+                       class="cert-btn download-btn">
+                        Download
+                    </a>
+                </div>
+            </div>
+        </div>
+         <!-- OCI Foundation -->
+        <div class="cert-card">
+
+            <div class="cert-icon oracle">
+                <i class="fas fa-cloud"></i>
+            </div>
+
+            <div class="cert-info">
+                <h3>OCI Foundation Associate</h3>
+                <p>Issued by: Oracle</p>
+
+                <div class="cert-buttons">
+                    <a href="certificates/OCI eCetrificate.PDF" 
+                       target="_blank" 
+                       class="cert-btn view-btn">
+                        View Certificate
+                    </a>
+
+                    <a href="certificates/OCI eCetrificate.PDF" 
+                       download 
+                       class="cert-btn download-btn">
+                        Download
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="section reveal">
+<h2>Contact Me</h2>
+
+<div class="contact-wrapper">
+
+<div class="contact-info">
+
+<div class="info-card">
+<i class="fas fa-envelope"></i>
+<h4>Email</h4>
+<a href="mailto:sriramparamasivam14@gmail.com" class="email-link">
+sriramparamasivam14@gmail.com
+</a>
+</div>
+
+<div class="info-card">
+<i class="fas fa-phone"></i>
+<h4>Phone</h4>
+<p>+91 9787659383</p>
+</div>
+
+<div class="info-card">
+<i class="fas fa-location-dot"></i>
+<h4>Location</h4>
+<p>Palani, Tamil Nadu, India</p>
+</div>
+
+</div>
+
+<div class="contact-form-box">
+<form id="contact-form">
+<input type="text" name="user_name" placeholder="Your Name" required>
+<input type="email" name="user_email" placeholder="Your Email" required>
+<textarea name="message" placeholder="Your Message" required></textarea>
+<button type="submit" class="btn primary">Send Message</button>
+</form>
+
+<p class="success-message"></p>
+
+<a href="https://wa.me/919787659383" target="_blank" class="whatsapp-btn">
+<i class="fab fa-whatsapp"></i> Chat on WhatsApp
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- AI BLOBS BACKGROUND -->
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<!-- MOUSE TRAIL -->
+<canvas id="trail"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
